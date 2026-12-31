@@ -19,11 +19,11 @@ lm_tag=A
 stage=10
 stop_stage=12
 
-asr_config=config/proposed_sactc_sot_r15.yaml
+asr_config=configs/proposed_sactc_sot_r15.yaml
 train_set=train_960_1mix2mix
 valid_set="dev_clean_2mix"
 test_sets="test_clean_1mix test_clean_2mix test_clean_3mix"
-inference_config=config/decode/decode_asr_aed_ctc.yaml
+inference_config=configs/decode/decode_asr_aed_ctc.yaml
 inference_asr_model=valid.acc.ave_10best.pth
 
 use_lm=false

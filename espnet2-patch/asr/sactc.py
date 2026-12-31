@@ -146,6 +146,7 @@ class SpeakerAwareCTC(BPECTC):
                 
         # Map risk strategy with correspond aggregation function
         aggregation_dict = {
+            'none': 'time',
             'logistic': 'time',
         }
 
