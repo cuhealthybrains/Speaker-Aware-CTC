@@ -12,9 +12,9 @@ import click
 
 
 @click.command()
-@click.option("--utt2rate", type=click.Path(exist=True), required=True, help="Utt2ovlp file")
-@click.option("--ref", type=click.Path(exist=True), required=True, help="Reference trn")
-@click.option("--hyp", type=click.Path(exist=True), required=True, help="Hypothsis trn")
+@click.option("--utt2rate", type=click.Path(exists=True), required=True, help="Utt2ovlp file")
+@click.option("--ref", type=click.Path(exists=True), required=True, help="Reference trn")
+@click.option("--hyp", type=click.Path(exists=True), required=True, help="Hypothsis trn")
 @click.option("--out_dir", type=click.Path(), required=True, help="Output directory")
 def main(
     utt2rate: click.Path,

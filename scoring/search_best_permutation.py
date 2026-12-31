@@ -91,9 +91,9 @@ def main(ref_utt, hyp, out_dir):
 
     # 3. write best ref and hyp
     with open(os.path.join(out_dir, 'best_ref.trn'), 'w') as f:
-        f.write('\n'.join(best_refs))
+        f.write('\n'.join(best_refs) + '\n')
     with open(os.path.join(out_dir, 'best_hyp.trn'), 'w') as f:
-        f.write('\n'.join(best_hyps))
+        f.write('\n'.join(best_hyps) + '\n')
 
 
 if __name__ == '__main__':
